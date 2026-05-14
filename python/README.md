@@ -14,4 +14,23 @@ When I wrote my (an)organic chemistry report in LaTeX, I dabbled into the [chemn
 
 ### How to use?
 
-> Detailed post will be found here (at a later date).
+> Detailed post can be found [here](https://khang-mol.github.io/blogs/eps3_from_svg.html).
+
+
+## orca_out_reader.py
+
+### What does it do?
+
+Takes orca output file and returns the final single point energy, final Gibbs free energy and a few vibrational frequencies on the console and as an output file calles "short.out"
+
+### Why is this useful?
+
+For my Master's thesis, I needed these specific values to calculate some energetic barriers. The vibrational frequencies are there to ensure, I got the correct enantiomer / transition state.
+
+### How to use?
+
+Go to the folder with your orca output file. Self explanatory after typing this inside your terminal:
+
+```
+python3 orca_out_reader.py "name_of_orca_file.out"
+```
